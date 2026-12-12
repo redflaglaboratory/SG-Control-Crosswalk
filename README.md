@@ -58,7 +58,10 @@ Editions are listed in [docs/SOURCES.md](docs/SOURCES.md).
 - https://github.com/center-for-threat-informed-defense/mappings-explorer
 
 ## Licence
-Content: CC BY 4.0. Scripts: MIT. (Add LICENSE files before publishing.)
+- **Content** (the mapping CSV, docs and examples): [CC BY 4.0](LICENSE). You can reuse and adapt it, including commercially, as long as you credit "SG Control Crosswalk by Nikhil Menath Gopalkrishnan" and link to this repository.
+- **Scripts** (everything in `scripts/`): [MIT](scripts/LICENSE).
+
+Source documents from MAS, PDPC and CSA are not included here and remain under their owners' terms. This repo only cites them.
 
 ## Author
 Nikhil Menath Gopalkrishnan. M.P.S. Cybersecurity Risk Management, Georgetown University.
