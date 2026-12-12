@@ -1,5 +1,8 @@
 # Changelog
 
+## Unreleased
+- Added licence files: CC BY 4.0 for content (LICENSE) and MIT for scripts (scripts/LICENSE). README licence section explains which applies where.
+
 ## v0.3 (December 2026)
 - Added MAS Notice on Cyber Hygiene as a source. New column `mas_cyber_hygiene_ref` maps paragraphs 4.1 to 4.6 onto existing controls (SGX-014, 015, 022, 023, 026, 042, 051). Guide in docs/MAS-CYBER-HYGIENE.md, citing the FSM notices that replaced Notice 655 on 10 May 2024.
 - Added four controls: SGX-059 policy and standard deviations, SGX-060 quality management (TRM 5.8), SGX-061 BYOD (TRM 11.3.7, Annex B), SGX-062 mobile app security (TRM Annex C).
